@@ -1,2 +1,16 @@
-# cardgame
-a card memory game build on reactjs, using react hooks, states and logic to store data and respond to users inputs based on situations. the game has been optimized to give a good experience on users choices on ui and its own logic so the player can take their time without facing bugs, visual stutters or unease while playing. going from the logic and the design the website is designed to be smooth, logical and responsive, making sure to have diffrent shuffles, logical scripts to pervent cards behaving outside of games design and a move/svore counter so the players can see their progress.
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the Oxlint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
